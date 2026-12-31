@@ -92,13 +92,6 @@ AirDRIVE achieved the **lowest error across all four metrics** against 18 baseli
 
 ---
 
-## Authors
-
-* **Md. Saimum Islam Hamza** — AirDRIVE architecture, physics dynamics, CRPS training
-* **Sharif Md. Husain** — Baseline implementations, evaluation pipeline, comparative analysis
-
----
-
 ## Acknowledgments & License
 
 * KnowAir dataset and city-graph construction protocol are adapted from **PM2.5-GNN** (Wang et al., *ACM SIGSPATIAL*, 2020).
